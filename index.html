@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>lafontina — velas aromáticas &amp; decorativas</title>
+<meta name="description" content="Velas aromáticas y decorativas 100% naturales, hechas a mano. Cera vegetal de coco, palma y palmiste.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Petit+Formal+Script&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ SPRIG ICON SPRITE (signature motif, reused as seal) ============ -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="icon-sprig" viewBox="0 0 40 40">
+    <path d="M20 34 L20 12" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <path d="M20 24 C14 22 11 17 12 11 C18 12 21 16 20 24 Z" fill="currentColor"/>
+    <path d="M20 20 C26 18 29 13 28 8 C22 9 19 13 20 20 Z" fill="currentColor"/>
+    <path d="M20 30 C15.5 28.5 13 25 13.5 21 C18 22 20.5 25 20 30 Z" fill="currentColor"/>
+    <path d="M20 27 C24.5 25.5 27 22 26.5 18 C22 19 19.5 22 20 27 Z" fill="currentColor"/>
+  </symbol>
+  <symbol id="icon-cart" viewBox="0 0 24 24">
+    <path d="M3 4h2l1.2 12.4a2 2 0 0 0 2 1.8h8.6a2 2 0 0 0 2-1.7L20 8H6.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="10" cy="21" r="1.4" fill="currentColor"/>
+    <circle cx="17" cy="21" r="1.4" fill="currentColor"/>
+  </symbol>
+  <symbol id="icon-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="icon-plus" viewBox="0 0 24 24">
+    <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="icon-minus" viewBox="0 0 24 24">
+    <path d="M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.1a8.1 8.1 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.1 8.1 0 1 1 12 20.1zm4.5-6.1c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-2-1.2-.7-.6-1.2-1.4-1.4-1.6-.1-.2 0-.4.1-.5.1-.1.2-.3.4-.4.1-.1.2-.3.2-.4.1-.2 0-.3 0-.4-.1-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2 1 2.4c.1.2 1.6 2.5 4 3.5.6.2 1 .4 1.3.5.6.2 1.1.1 1.5.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1 0-.1-.2-.2-.4-.3z"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="site-header">
+  <div class="wrap header-inner">
+    <a href="#inicio" class="brand">
+      <img src="images/logo.png" alt="lafontina" class="brand-logo">
+    </a>
+    <nav class="main-nav" id="main-nav">
+      <a href="#velas">Velas</a>
+      <a href="#sets">Sets</a>
+      <a href="#souvenirs">Souvenirs</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-btn" id="cart-open" aria-label="Ver carrito">
+        <svg class="icon"><use href="#icon-cart"/></svg>
+        <span class="cart-count" id="cart-count" hidden>0</span>
+      </button>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="inicio">
+    <div class="hero-inner">
+      <img src="images/logo.png" alt="lafontina" class="hero-logo">
+      <p class="hero-script">catálogo de velas</p>
+      <p class="hero-tagline">Aromáticas &amp; decorativas — 100% naturales, hechas a mano en Paraguay</p>
+      <div class="hero-cta">
+        <a href="#velas" class="btn btn-primary">Ver velas</a>
+        <a href="#sets" class="btn btn-ghost">Ver sets</a>
+      </div>
+    </div>
+    <div class="hero-flame" aria-hidden="true">
+      <svg viewBox="0 0 40 60" class="flame-svg">
+        <path class="flame-path" d="M20 4 C10 20 6 30 12 42 C15 49 25 49 28 42 C34 30 30 20 20 4Z"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ============ INFO STRIP ============ -->
+  <section class="info-strip">
+    <div class="wrap info-inner">
+      <div class="info-col">
+        <span class="eyebrow">100% natural · hecho a mano</span>
+        <h2 class="info-title">Una cera que respeta lo natural</h2>
+        <p>Utilizamos un blend de cera de <strong>coco</strong>, <strong>palma</strong> y <strong>palmiste</strong>: una cera vegetal, biodegradable y de combustión limpia — pensada para acompañar tus momentos sin dejar huella.</p>
+      </div>
+      <ul class="info-badges">
+        <li><svg class="icon"><use href="#icon-sprig"/></svg><span>Vegetal &amp; biodegradable</span></li>
+        <li><svg class="icon"><use href="#icon-sprig"/></svg><span>Combustión limpia</span></li>
+        <li><svg class="icon"><use href="#icon-sprig"/></svg><span>Hecho a mano</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ VELAS ============ -->
+  <section class="section" id="velas">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow-script">nuestra colección</p>
+        <h2 class="section-title">Velas</h2>
+      </div>
+      <div class="product-grid" id="candles-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ SETS ============ -->
+  <section class="section section-alt" id="sets">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow-script">para regalar o regalarte</p>
+        <h2 class="section-title">Sets</h2>
+        <p class="section-sub">¡Armá tu box con las velas que tenemos disponibles en stock!</p>
+      </div>
+      <div class="product-grid product-grid-sets" id="sets-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ SOUVENIRS ============ -->
+  <section class="section" id="souvenirs">
+    <div class="wrap">
+      <div class="souvenir-card">
+        <div class="souvenir-text">
+          <p class="eyebrow-script">souvenirs</p>
+          <h2 class="section-title">Velas para eventos</h2>
+          <p>100% personalizables en frasco, packaging, aroma y diseño. Ideales para bodas, cumpleaños, baby showers y cualquier ocasión especial.</p>
+          <p class="souvenir-note"><strong>A partir de 10 unidades.</strong> El costo dependerá de todos los detalles que lleve cada vela.</p>
+          <a id="souvenir-whatsapp" class="btn btn-primary" target="_blank" rel="noopener">
+            <svg class="icon"><use href="#icon-whatsapp"/></svg>
+            Consultar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT / TRUST STRIP ============ -->
+  <section class="about-strip">
+    <div class="wrap about-inner">
+      <div class="seal-badge seal-badge-lg" aria-hidden="true">
+        <svg class="icon"><use href="#icon-sprig"/></svg>
+      </div>
+      <p class="about-quote">Cada vela lafontina se hace a mano, en pequeños lotes, con cera vegetal y mucho cariño por los detalles.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer" id="contacto">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="images/logo.png" alt="lafontina" class="footer-logo">
+      <p>velas aromáticas &amp; decorativas</p>
+    </div>
+    <div class="footer-col">
+      <h3>Contacto</h3>
+      <a id="footer-whatsapp" href="#" target="_blank" rel="noopener">WhatsApp: +595 985 530718</a>
+      <a href="https://www.instagram.com/lafontina_/" target="_blank" rel="noopener">@lafontina_</a>
+    </div>
+    <div class="footer-col">
+      <h3>Info</h3>
+      <p>Pedidos coordinados por WhatsApp.</p>
+      <p>Velas XL y souvenirs sobre pedido.</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 lafontina — hecho a mano en Paraguay</p>
+  </div>
+</footer>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras">
+  <div class="cart-header">
+    <h2>Tu carrito <svg class="icon"><use href="#icon-sprig"/></svg></h2>
+    <button id="cart-close" aria-label="Cerrar carrito"><svg class="icon"><use href="#icon-close"/></svg></button>
+  </div>
+  <div class="cart-body" id="cart-body">
+    <!-- items injected by JS -->
+  </div>
+  <div class="cart-footer" id="cart-footer">
+    <div class="cart-total-row">
+      <span>Total</span>
+      <span id="cart-total">0 Gs.</span>
+    </div>
+    <a id="cart-whatsapp-btn" class="btn btn-primary btn-block" target="_blank" rel="noopener">
+      <svg class="icon"><use href="#icon-whatsapp"/></svg>
+      Enviar pedido por WhatsApp
+    </a>
+    <p class="cart-note">Coordinamos el pago y la entrega por WhatsApp.</p>
+  </div>
+</aside>
+
+<!-- ============ TOAST ============ -->
+<div class="toast" id="toast"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
